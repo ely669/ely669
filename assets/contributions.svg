@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Contribution calendar">
   <rect x="0.5" y="0.5" width="999" height="229" rx="24" fill="#0d0d0d" stroke="#ffffff" stroke-opacity="0.09"/>
   <text x="44" y="46" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" letter-spacing="2.4" fill="#7b7b7b">CONTRIBUTIONS · LAST 12 MONTHS</text>
-  <text x="956" y="46" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" fill="#7b7b7b" text-anchor="end">8,477 IN THE LAST YEAR</text>
+  <text x="956" y="46" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" fill="#7b7b7b" text-anchor="end">8,648 IN THE LAST YEAR</text>
   <line x1="44" y1="64" x2="956" y2="64" stroke="#ffffff" stroke-opacity="0.07"/>
   <text x="44" y="74" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" fill="#7b7b7b">Dec</text>
   <text x="72" y="74" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" fill="#7b7b7b">Jan</text>
@@ -181,13 +181,13 @@
   <rect x="366" y="100" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-06-01: 0</title></rect>
   <rect x="366" y="114" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-06-02: 5</title></rect>
   <rect x="366" y="128" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.95"><title>2026-06-03: 27</title></rect>
-  <rect x="366" y="142" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-06-04: 12</title></rect>
+  <rect x="366" y="142" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-06-04: 11</title></rect>
   <rect x="366" y="156" width="11" height="11" rx="2.5" fill="#c0a0f0" fill-opacity="0.38"><title>2026-06-05: 3</title></rect>
   <rect x="366" y="170" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-06-06: 0</title></rect>
   <rect x="380" y="86" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-06-07: 0</title></rect>
   <rect x="380" y="100" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-06-08: 6</title></rect>
   <rect x="380" y="114" width="11" height="11" rx="2.5" fill="#c0a0f0" fill-opacity="0.38"><title>2026-06-09: 1</title></rect>
-  <rect x="380" y="128" width="11" height="11" rx="2.5" fill="#c0a0f0" fill-opacity="0.38"><title>2026-06-10: 1</title></rect>
+  <rect x="380" y="128" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-06-10: 0</title></rect>
   <rect x="380" y="142" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-06-11: 0</title></rect>
   <rect x="380" y="156" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-06-12: 0</title></rect>
   <rect x="380" y="170" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-06-13: 0</title></rect>
@@ -292,8 +292,8 @@
   <rect x="590" y="86" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-09-20: 0</title></rect>
   <rect x="590" y="100" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-09-21: 5</title></rect>
   <rect x="590" y="114" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-09-22: 7</title></rect>
-  <rect x="590" y="128" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-09-23: 45</title></rect>
-  <rect x="590" y="142" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-09-24: 130</title></rect>
+  <rect x="590" y="128" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-09-23: 48</title></rect>
+  <rect x="590" y="142" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-09-24: 131</title></rect>
   <rect x="590" y="156" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-09-25: 51</title></rect>
   <rect x="590" y="170" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-09-26: 12</title></rect>
   <rect x="604" y="86" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-09-27: 10</title></rect>
@@ -319,7 +319,7 @@
   <rect x="632" y="170" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.95"><title>2026-10-17: 32</title></rect>
   <rect x="646" y="86" width="11" height="11" rx="2.5" fill="#c0a0f0" fill-opacity="0.38"><title>2026-10-18: 2</title></rect>
   <rect x="646" y="100" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-10-19: 12</title></rect>
-  <rect x="646" y="114" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-10-20: 127</title></rect>
+  <rect x="646" y="114" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-10-20: 132</title></rect>
   <rect x="646" y="128" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.95"><title>2026-10-21: 31</title></rect>
   <rect x="646" y="142" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-10-22: 84</title></rect>
   <rect x="646" y="156" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-10-23: 34</title></rect>
@@ -340,24 +340,24 @@
   <rect x="674" y="170" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.95"><title>2026-11-07: 32</title></rect>
   <rect x="688" y="86" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-11-08: 9</title></rect>
   <rect x="688" y="100" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-09: 41</title></rect>
-  <rect x="688" y="114" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-10: 50</title></rect>
-  <rect x="688" y="128" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-11: 252</title></rect>
+  <rect x="688" y="114" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-10: 60</title></rect>
+  <rect x="688" y="128" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-11: 305</title></rect>
   <rect x="688" y="142" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-12: 81</title></rect>
   <rect x="688" y="156" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.95"><title>2026-11-13: 21</title></rect>
   <rect x="688" y="170" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-11-14: 0</title></rect>
   <rect x="702" y="86" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-11-15: 0</title></rect>
   <rect x="702" y="100" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-16: 86</title></rect>
   <rect x="702" y="114" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-17: 49</title></rect>
-  <rect x="702" y="128" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-18: 79</title></rect>
+  <rect x="702" y="128" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-18: 81</title></rect>
   <rect x="702" y="142" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.6"><title>2026-11-19: 13</title></rect>
   <rect x="702" y="156" width="11" height="11" rx="2.5" fill="#c0a0f0" fill-opacity="0.38"><title>2026-11-20: 4</title></rect>
   <rect x="702" y="170" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-21: 127</title></rect>
   <rect x="716" y="86" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-22: 144</title></rect>
-  <rect x="716" y="100" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-23: 84</title></rect>
-  <rect x="716" y="114" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-24: 65</title></rect>
-  <rect x="716" y="128" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-25: 65</title></rect>
-  <rect x="716" y="142" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-26: 45</title></rect>
-  <rect x="716" y="156" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-27: 54</title></rect>
+  <rect x="716" y="100" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-23: 86</title></rect>
+  <rect x="716" y="114" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-24: 73</title></rect>
+  <rect x="716" y="128" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-25: 71</title></rect>
+  <rect x="716" y="142" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-26: 46</title></rect>
+  <rect x="716" y="156" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-27: 56</title></rect>
   <rect x="716" y="170" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-28: 44</title></rect>
   <rect x="730" y="86" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-11-29: 55</title></rect>
   <rect x="730" y="100" width="11" height="11" rx="2.5" fill="#c0a0f0" fill-opacity="0.38"><title>2026-11-30: 1</title></rect>
@@ -381,7 +381,9 @@
   <rect x="758" y="156" width="11" height="11" rx="2.5" fill="#c0a0f0" fill-opacity="0.38"><title>2026-12-18: 3</title></rect>
   <rect x="758" y="170" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-12-19: 0</title></rect>
   <rect x="772" y="86" width="11" height="11" rx="2.5" fill="#c0a0f0" fill-opacity="0.38"><title>2026-12-20: 3</title></rect>
-  <rect x="772" y="100" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2026-12-21: 0</title></rect>
+  <rect x="772" y="100" width="11" height="11" rx="2.5" fill="#7b1dff" fill-opacity="0.95"><title>2026-12-21: 20</title></rect>
+  <rect x="772" y="114" width="11" height="11" rx="2.5" fill="#a447ff" fill-opacity="1"><title>2026-12-22: 58</title></rect>
+  <rect x="772" y="128" width="11" height="11" rx="2.5" fill="#c0a0f0" fill-opacity="0.38"><title>2026-12-23: 3</title></rect>
   <text x="840" y="208" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" fill="#7b7b7b" text-anchor="end">less</text>
   <rect x="848" y="198" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"/>
   <rect x="864" y="198" width="11" height="11" rx="2.5" fill="#c0a0f0" fill-opacity="0.38"/>
